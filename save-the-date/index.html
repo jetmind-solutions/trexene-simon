@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wedding Post · Save the date for Trexene &amp; Simon</title>
+<meta name="claude:search" content="A wedding save-the-date designed as an antique newspaper front page on aged parchment for Trexene and Simon: wood-type headline, a large front photograph that slowly changes, the day and place, a countdown, and a clip-and-keep card that adds the wedding to the guest's calendar.">
+<meta name="description" content="Save the date · Saturday, October 16, 2027 · Lincoln, Ontario">
+<meta name="theme-color" content="#1d120c">
+<meta property="og:title" content="Save the date · Trexene &amp; Simon">
+<meta property="og:description" content="Saturday, October 16, 2027 · Lincoln, Ontario">
+<meta property="og:image" content="../assets/news/og-save-the-date.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/news.css">
+<link rel="stylesheet" href="../assets/css/antique.css">
+<script src="../assets/js/config.js"></script>
+<script>document.documentElement.dataset.paper=(new URLSearchParams(location.search).get('style')||INVITE.newspaper.style)==='classic'?'classic':'antique'</script>
+</head>
+<body>
+<main class="page" id="page">
+  <header>
+    <div class="ears"><span>Special edition</span><span data-date></span><span data-area></span></div>
+    <p class="mast" data-mast></p>
+    <div class="ears sub"><span>Printed with love for our family and friends</span></div>
+  </header>
+
+  <!-- .an = antique style only, .cl = classic style only -->
+  <div class="strip an">
+    <p class="black"><b>The wedding ceremony</b><span>She said yes</span></p>
+    <p><b>The day</b><span data-short></span></p>
+    <p><b>The place</b><span data-venue></span>, <span data-area></span></p>
+  </div>
+
+  <p class="to" data-to hidden></p>
+  <p class="tab an"><b><span class="hand" aria-hidden="true">&#9758;&#65038;</span>It&rsquo;s a big day</b><span>Trexene and Simon are getting married</span></p>
+  <div class="head"><h1>Save the date!</h1></div>
+  <p class="deck">Trexene and Simon are getting married.</p>
+
+  <section class="front">
+    <article class="col lead">
+      <h2>The announcement</h2>
+      <p class="drop"><b data-bride-full></b> and <b data-groom-full></b> will be married on <span data-longdate></span>, at <span data-venue></span> in <span data-area></span>.</p>
+      <p>The couple would be overjoyed to have you there. For now, please mark the day in your calendar and keep it free for them.</p>
+      <p class="sign">With love,<br>Trexene &amp; Simon</p>
+    </article>
+    <figure class="photo main cl"><img data-photo alt="" width="1200" height="900"><figcaption data-caption></figcaption></figure>
+    <figure class="live an" role="img" aria-label="Photographs of Trexene and Simon"><div class="plates" data-plates></div>
+      <figcaption><b>Trexene &amp; Simon</b><span>are getting married</span><strong data-short></strong></figcaption></figure>
+    <aside class="box">
+      <h2>The details</h2>
+      <dl>
+        <dt>The day</dt><dd data-date></dd>
+        <dt>The place</dt><dd><span data-venue></span><br><small data-address></small><br><a data-maps target="_blank" rel="noopener">See the map</a></dd>
+        <dt>The dress</dt><dd>Black tie</dd>
+      </dl>
+      <p class="days" data-days hidden><b></b><span></span></p>
+    </aside>
+  </section>
+
+  <section class="second">
+    <figure class="photo"><img src="../assets/news/print-1.jpg" alt="Trexene and Simon in warm hats beside a lake" width="1000" height="750" loading="lazy"><figcaption>Bundled up, side by side.</figcaption></figure>
+    <article class="col">
+      <h2>Your invitation follows</h2>
+      <p>A personal invitation will come to you later, with your name on it. It will tell you everything about the evening, and it is where you will send your reply and choose your main course.</p>
+    </article>
+    <figure class="photo"><img src="../assets/news/print-2.jpg" alt="Trexene and Simon smiling beside the sea" width="1000" height="750" loading="lazy"><figcaption>Sea breeze and big smiles.</figcaption></figure>
+  </section>
+
+  <section class="coupon" id="keep" aria-labelledby="kh">
+    <p class="cut" aria-hidden="true"><span>Clip and keep</span></p>
+    <h2 id="kh">Keep this day free</h2>
+    <div class="big"><span data-weekday></span><b data-monthday></b><span data-year></span></div>
+    <p class="where"><span data-venue></span>, <span data-area></span></p>
+    <div class="cal"><a href="../assets/save-the-date.ics">Add to my calendar</a><a class="alt" data-gcal target="_blank" rel="noopener">Google Calendar</a></div>
+    <p class="noreply">No reply is needed yet.</p>
+  </section>
+
+  <footer>
+    <span>Real love</span><span>Good wine</span><span>Black tie</span>
+  </footer>
+  <p class="print">Printed by <span class="jm" aria-label="JetMind Solutions Enterprises"><b>JET</b><b>MIND</b> Solutions Enterprises</span></p>
+</main>
+<a class="jump off" href="#keep">Add it to my calendar</a>
+<button class="tune off" id="tune" type="button" aria-label="Play music" hidden><i></i><i></i><i></i><i></i></button>
+<audio id="song" preload="none" loop></audio>
+<script src="../assets/js/news.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding guide · Trexene &amp; Simon</title>
+<meta name="description" content="Where to stay, how to get there and what to know for October 16, 2027">
+<meta name="theme-color" content="#15294b">
+<meta property="og:title" content="Wedding guide · Trexene &amp; Simon">
+<meta property="og:description" content="Stays, travel and everything to know before the day">
+<meta property="og:image" content="../assets/img/og-image.jpg">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="guide">
+<nav class="gnav" aria-label="Wedding guide"><a href="#stay">Stay</a><a href="#travel">Getting here</a><a href="#know">Good to know</a><a data-home href="../">Invitation</a></nav>
+<main>
+<header class="ghero"><video class="bgv" id="film" muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="shade"></div>
+  <div class="ghero-in"><p class="gn">Trexene &amp; Simon</p><h1>The wedding guide</h1><p data-when></p></div></header>
+<section class="white" id="stay"><div class="wrap"><div class="ghead"><h2>Where to stay</h2><p class="lead" data-stay-lead></p></div><ul class="stays" data-stays></ul></div></section>
+<section class="navy gnavy" id="travel"><div class="wrap"><div class="ghead"><h2>Getting here</h2><p class="lead" data-travel-lead></p><a class="btn" data-maps target="_blank" rel="noopener">Open the venue in Maps</a></div><div class="ways" data-ways></div></div></section>
+<section class="white" id="know"><div class="wrap know"><figure class="arch"><img src="../assets/photos/selfie-700.jpg" alt="Trexene and Simon smiling among rocky peaks" loading="lazy"></figure><div><h2>Good to know</h2><div data-know></div></div></div></section>
+<footer class="foot gfoot"><div class="foot-in"><p class="names">Trexene &amp; Simon</p><p data-when></p><p class="gb"><a class="btn" data-rsvp href="../#rsvp">Send your reply</a></p></div>
+<div class="credit"><span>Powered by</span><span class="jm" aria-label="JetMind Solutions Enterprises"><span class="jm-w"><b class="j1">JET</b><b class="j2">MIND</b><i class="jd"></i></span><span class="jm-s">SOLUTIONS ENTERPRISES</span></span></div></footer>
+</main>
+<script src="../assets/js/config.js"></script>
+<script>
+{
+const C=INVITE,G=C.guide,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dest=encodeURIComponent(`${C.venue}, ${C.address}`),dir=a=>`https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(a)}&destination=${dest}`,a=(u,t)=>`<a href="${esc(u)}"${u.startsWith('http')?' target="_blank" rel="noopener"':''}>${esc(t)}</a>`;
+$$('[data-when]').forEach(e=>e.textContent=`${C.weekday}, ${C.dateShort} · ${C.venue}, ${C.venueArea}`);$('[data-stay-lead]').textContent=G.stayLead;$('[data-travel-lead]').textContent=G.travelLead;$('[data-maps]').href=C.mapsUrl;
+$('[data-stays]').innerHTML=G.stays.map(s=>`<li><div><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p></div><div class="sl"><span>${esc(s.address)}</span>${s.web?a(s.web,'Website'):''}${a('tel:+1'+s.phone.replace(/\D/g,''),s.phone)}${s.here?'':a(dir(s.name+', '+s.address),'Route to the wedding')}</div></li>`).join('');
+$('[data-ways]').innerHTML=G.travel.map(t=>`<article><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p>${(t.links||[]).map(([n,u])=>a(u.startsWith('from:')?dir(u.slice(5)):u,n)).join('')}</article>`).join('');
+$('[data-know]').innerHTML=G.know.map(([h,t,l])=>`<details><summary>${esc(h)}</summary><p>${esc(t)}</p>${l?`<p>${a(l[1],l[0])}</p>`:''}</details>`).join('');
+/* a guest who came from their own invitation keeps their name, so the reply still opens for them */
+const q=new URLSearchParams(location.search),p=new URLSearchParams();['to','plus'].forEach(k=>q.get(k)&&p.set(k,q.get(k)));const s=p.toString();
+if(s){$('[data-home]').href='../?'+s+'#invitation';$('[data-rsvp]').href='../?'+s+'#rsvp'}else{$('[data-home]').hidden=true;$('.gb').textContent='To reply, please open your personal invitation link.'}
+const v=$('#film'),k='rows-'+(innerHeight>innerWidth*1.05?'tall':'wide');v.poster=`../assets/media/${k}.jpg`;v.src=`../assets/media/${k}.mp4`;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{});
+}
+</script>
+</body>
+</html>
