@@ -1,0 +1,58 @@
+/* THE ANTIQUE STYLE: aged parchment, wood type, black banner strips, a slowly changing front photograph.
+   Used unless config.js has style: 'classic' */
+@font-face{font-family:Mast;src:url(../fonts/metamorphous-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Wood;src:url(../fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Strip;src:url(../fonts/league-gothic-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Fell;src:url(../fonts/im-fell-double-pica-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Fell;font-style:italic;src:url(../fonts/im-fell-double-pica-latin-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Script;src:url(../fonts/pinyon-script-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Hand;src:url(../fonts/hand.woff2) format("woff2");unicode-range:U+261E}
+[data-paper=antique]{--ink:#21150b;--soft:#4a3218;--paper:#cba574;--blue:#21150b;--cream:#ecd3a4;--rule:2px solid var(--ink)}
+[data-paper=antique] body{font-family:Fell,Georgia,serif;font-size:20px;line-height:1.42}
+[data-paper=antique] .page{max-width:1060px;background:var(--paper) url(../news/parchment.jpg) center top/100% auto;padding:clamp(16px,2.6vw,34px) clamp(15px,3.2vw,44px) 30px;
+  box-shadow:inset 0 0 90px rgba(82,46,10,.5),inset 0 0 14px rgba(60,32,6,.55),0 3px 0 #8d6a3c,0 30px 70px rgba(0,0,0,.65)}
+[data-paper=antique] .page>header,[data-paper=antique] .head{container-type:inline-size}
+[data-paper=antique] .ears{display:none}
+[data-paper=antique] header{border-top:4px solid var(--ink);box-shadow:inset 0 5px 0 -3px var(--ink);padding-top:clamp(4px,1.2vw,12px)}
+[data-paper=antique] .mast{position:relative;font-family:Mast,serif;text-transform:uppercase;-webkit-text-stroke:.028em var(--ink);font-size:10.4vw;font-size:min(12.1cqw,7.4rem);line-height:1;letter-spacing:-.045em;margin:.46em 0 .1em}
+[data-paper=antique] .the{position:absolute;left:0;right:0;top:-1.02em;font-size:.36em;text-transform:none;letter-spacing:0;line-height:1}
+[data-paper=antique] .strip{display:grid;grid-template-columns:2.1fr .8fr 1fr;gap:18px;align-items:start;border-top:var(--rule);border-bottom:var(--rule);padding:9px 0}
+.strip p:not(.black){padding-top:.3em}.strip p{margin:0;font-size:1.02rem;line-height:1.25}.strip p b{display:block;font:400 1.3rem/1.1 Strip,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.strip .black{background:var(--ink);color:var(--cream);padding:.45em .7em .5em;display:flex;align-items:baseline;justify-content:space-between;gap:.2em 1em;flex-wrap:wrap}
+.strip .black b{font-size:clamp(1.75rem,4.2vw,2.75rem);line-height:1}.strip .black span{font:400 1.35rem/1 Strip,sans-serif;text-transform:uppercase;letter-spacing:.09em}
+[data-paper=antique] .to{font-size:1.4rem;margin:12px 0 -2px}
+[data-paper=antique] .tab{display:flex;align-items:center;gap:8px 16px;margin:16px 0 0;font-style:italic;font-size:1.25rem;line-height:1.2}
+.tab b{flex:none;display:flex;align-items:center;gap:.4em;background:var(--ink);color:var(--cream);font:400 1.65rem/1 Strip,sans-serif;text-transform:uppercase;letter-spacing:.07em;padding:.28em .6em .32em}.hand{font:1.25em/.8 Hand,serif}
+[data-paper=antique] h1{font-family:Wood,serif;font-weight:400;font-size:9.6vw;font-size:min(11.2cqw,6.85rem);line-height:.95;text-align:center;letter-spacing:-.025em;white-space:nowrap;margin:.13em 0 .15em}
+[data-paper=antique] .deck{display:none}
+[data-paper=antique] .front{grid-template-columns:1fr 1.95fr;grid-template-rows:auto 1fr;gap:20px 28px;border-top:5px solid var(--ink);padding-top:20px}
+[data-paper=antique] h2,[data-paper=antique] h3{font-family:Strip,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.045em}
+[data-paper=antique] h2{font-size:2rem;line-height:1;padding-bottom:8px}[data-paper=antique] h3{font-size:1.5rem}
+[data-paper=antique] .col p{font-size:1.1rem}[data-paper=antique] .col b{font-weight:400;font-style:italic}
+[data-paper=antique] .col .drop b{font-style:normal}[data-paper=antique] .drop::first-letter{font-family:Mast,serif;font-size:3.5em;line-height:.82;padding:.05em .1em 0 0}
+[data-paper=antique] .col .sign{font:400 2.05rem/1.1 Script,cursive;margin:0}
+/* the photographs that breathe and change, like a page from a storybook */
+.live{position:relative;margin:0;background:#1c140b;grid-column:2;grid-row:1/3;min-height:640px;overflow:hidden;border:3px solid var(--ink);box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink)}
+.plates img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 24%;opacity:0;transform:scale(1.015);will-change:opacity,transform}
+.plates .was{opacity:1;transform:scale(1.085);z-index:0}.plates .on{opacity:1;transform:scale(1.085);z-index:1;transition:opacity 1.9s ease,transform 9s linear}
+.live::after{content:"";z-index:1;position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(18,11,5,.86) 72%)}
+.live figcaption{position:absolute;z-index:2;left:0;right:0;bottom:clamp(16px,4%,34px);color:#f6e6c6;padding:0 12px;font-style:normal;font-size:1.15rem;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.live figcaption b{display:block;font:400 clamp(2.5rem,7vw,4.3rem)/1.05 Script,cursive}.live figcaption span{font-style:italic}.live figcaption strong{display:block;font:400 clamp(1.6rem,4.4vw,2.5rem)/1.1 Strip,sans-serif;text-transform:uppercase;letter-spacing:.12em;margin-top:4px}
+[data-paper=antique] .box{align-self:start;border-width:2px;outline-width:1px;padding:18px 18px 14px}[data-paper=antique] .box h3{border-top:var(--rule);margin:10px 0 4px;padding-top:12px}
+[data-paper=antique] dt{font:400 1.25rem/1.2 Strip,sans-serif;text-transform:uppercase;letter-spacing:.05em}[data-paper=antique] dd{font-size:1.15rem}[data-paper=antique] dd small{font-size:1rem}
+[data-paper=antique] .photo img{mix-blend-mode:normal;filter:sepia(.42) brightness(1.02);border:2px solid var(--ink)}[data-paper=antique] figcaption{font-size:1.02rem}[data-paper=antique] .live figcaption{color:#f6e6c6;font-size:1.2rem}
+[data-paper=antique] .second{border-top:5px solid var(--ink)}
+[data-paper=antique] .coupon{border-color:var(--ink)}[data-paper=antique] .cut span{background:var(--ink);color:var(--cream);font-size:1.05rem}
+[data-paper=antique] .coupon h2{font:400 clamp(2.2rem,7.4vw,4.2rem)/1 Wood,serif;letter-spacing:-.02em}
+[data-paper=antique] .big{font:400 clamp(1.5rem,5vw,2.3rem)/1.15 Strip,sans-serif;text-transform:uppercase;letter-spacing:.16em}[data-paper=antique] .big b{font:400 clamp(2.5rem,11.5vw,6.6rem)/1.05 Wood,serif;letter-spacing:-.02em}
+[data-paper=antique] .where{font-size:1.35rem}[data-paper=antique] .noreply{font-size:1.25rem}
+[data-paper=antique] .cal a,[data-paper=antique] .jump{font:400 1.6rem/1 Strip,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--cream)}[data-paper=antique] .cal a.alt{color:var(--ink)}
+[data-paper=antique] .days{font:400 1.7rem/1 Strip,sans-serif;text-transform:uppercase;letter-spacing:.06em}[data-paper=antique] .days b{font:400 2.7rem/1 Wood,serif;letter-spacing:-.01em}
+[data-paper=antique] footer{font:400 1.4rem/1.2 Strip,sans-serif;text-transform:uppercase;letter-spacing:.08em}[data-paper=antique] .print{color:var(--ink)}[data-paper=antique] .jm b+b{color:#0d3f78}
+@media(max-width:900px){[data-paper=antique] .front{grid-template-columns:1fr 1.5fr}}
+@media(max-width:700px){
+  [data-paper=antique] .front{grid-template-columns:1fr;grid-template-rows:none}[data-paper=antique] .live{order:-1;grid-column:1;grid-row:auto;min-height:0;aspect-ratio:4/5;margin:2px 4px}
+  [data-paper=antique] .strip{grid-template-columns:1fr 1fr;gap:9px 16px}.strip .black{grid-column:1/-1}
+  [data-paper=antique] .page{background-size:170% auto;box-shadow:inset 0 0 46px rgba(82,46,10,.5),inset 0 0 9px rgba(60,32,6,.55),0 30px 70px rgba(0,0,0,.65)}
+}
+@media(max-width:420px){[data-paper=antique] .tab{font-size:1.15rem}.tab b{font-size:1.5rem}}
