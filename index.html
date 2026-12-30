@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trexene &amp; Simon · October 16, 2027</title>
+<meta name="claude:search" content="A black-tie vineyard wedding invitation website for Trexene and Simon. A carved white grapevine card is tied with a white satin ribbon; guests tap, the filmed ribbon slips away to show a navy wax seal, and the card opens in two halves onto a filmed walk through golden vines, followed by the couple’s photos, the order of the day, a photo dress-code guide, gifts, and an RSVP with a plus one and a main-course choice.">
+<meta name="description" content="Trexene &amp; Simon · Saturday, October 16, 2027 · Vieni Estates, Lincoln, Ontario">
+<meta name="theme-color" content="#e3e9f1">
+<meta property="og:title" content="Trexene &amp; Simon · October 16, 2027">
+<meta property="og:description" content="You are invited · Vieni Estates, Lincoln, Ontario">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playfair-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className=innerHeight>innerWidth*1.05?'tall':'wide'</script>
+</head>
+<body class="locked">
+
+<!-- 1 · the closed card, tied with a white satin ribbon. Tap: the ribbon slips away, the wax seal shows, the card opens in two halves -->
+<section class="gate" id="gate" aria-label="Your invitation, tied with a white ribbon">
+  <div class="cast l"></div><div class="cast r"></div>
+  <div class="door r"><div class="face"><div class="full"><p class="top"><i data-for>You are invited</i><b><span data-bride></span> &amp; <span data-groom></span></b></p></div><span class="dim"></span></div><span class="edge"></span><span class="back"></span></div>
+  <div class="door l"><div class="face"><div class="full"><p class="top" aria-hidden="true"><i data-for>You are invited</i><b><span data-bride></span> &amp; <span data-groom></span></b></p></div><span class="dim"></span></div><span class="edge"></span><span class="back"></span><img class="seal" src="assets/img/seal.webp" alt="" width="480" height="480"></div>
+  <div class="film" id="film"><video id="open" muted playsinline preload="auto" aria-hidden="true"></video><p class="top" aria-hidden="true"><i data-for>You are invited</i><b><span data-bride></span> &amp; <span data-groom></span></b></p></div>
+  <button class="tap" id="untie" type="button" aria-label="Untie the ribbon and open the invitation"><span class="bottom">Tap to untie the ribbon</span></button>
+</section>
+
+<button class="music" id="music" type="button" aria-label="Pause music" hidden><i></i><i></i><i></i><i></i></button>
+<audio id="song" preload="none" loop></audio>
+
+<main>
+<!-- 2 · through the doors: a slow walk into the vineyard -->
+<header class="enter" id="top">
+  <div class="walk"><video class="bgv" id="walk" muted loop playsinline preload="auto" data-loop="enter" aria-hidden="true"></video></div>
+  <div class="veil"></div>
+  <div class="words">
+    <p class="k">Together with their families</p>
+    <h1><span data-bride></span> <em>&amp;</em> <span data-groom></span></h1>
+    <p class="it">request the pleasure of your company<br>at their wedding</p>
+    <p class="d" data-longday></p>
+    <p class="v"><span data-venue></span>, <span data-area></span></p>
+  </div>
+  <a class="cue" href="#invitation" aria-label="Scroll down"><i></i></a>
+</header>
+
+<!-- 3 · personal letter -->
+<section class="navy" id="invitation">
+  <div class="wrap inv">
+    <div class="arch rv" data-portrait></div>
+    <div class="rv">
+      <p class="dear" data-dear></p>
+      <h2>We would love to have you with us</h2>
+      <p class="body"><b data-bride-full></b> and <b data-groom-full></b> joyfully invite you to celebrate their marriage among the vines.</p>
+      <div class="date"><span data-weekday></span><strong><small data-month></small><b data-day></b><small data-year></small></strong><span data-time></span></div>
+      <div class="btns"><a class="btn" href="#rsvp">Send your reply</a><a class="btn line" data-maps target="_blank" rel="noopener">Get directions</a><a class="btn line" data-gcal target="_blank" rel="noopener">Add to calendar</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · vineyard film + countdown -->
+<section class="band" id="countdown">
+  <div class="px"><video class="bgv" muted loop playsinline preload="none" data-loop="rows" aria-hidden="true"></video></div>
+  <div class="shade"></div>
+  <div class="band-in rv">
+    <h2>Until we raise our glasses</h2>
+    <div class="count" role="timer">
+      <div><b data-cd="d">0</b><small>days</small></div><div><b data-cd="h">0</b><small>hours</small></div>
+      <div><b data-cd="m">0</b><small>minutes</small></div><div><b data-cd="s">0</b><small>seconds</small></div>
+    </div>
+    <p class="after" hidden>Today we celebrate. Thank you for being part of our story.</p>
+  </div>
+</section>
+
+<!-- 5 · the day -->
+<section class="white day" id="programme">
+  <div class="wrap day-grid">
+    <div class="rv"><h2>The order of the day</h2><ol data-programme></ol>
+      <p class="addr"><b data-venue></b><br><span data-address></span></p></div>
+    <div class="frame rv"><video class="fv" muted loop playsinline preload="none" data-loop="feast" aria-hidden="true"></video></div>
+  </div>
+</section>
+
+<!-- 6 · the couple's photos -->
+<section class="navy" id="us">
+  <div class="wrap rv"><h2 class="c">The two of us</h2></div>
+  <div class="wrap mosaic" data-photos></div>
+</section>
+
+<!-- 7 · dress code -->
+<section class="white" id="dress">
+  <div class="wrap">
+    <div class="rv c"><h2 data-dress-code></h2><p class="lead">We would love to see you dressed for an elegant evening.</p></div>
+    <div class="looks" data-looks></div>
+    <div class="party rv" data-party></div>
+    <div class="avoid rv"><h3>Kindly leave at home</h3><ul data-avoid></ul></div>
+  </div>
+</section>
+
+<!-- 8 · gifts over satin -->
+<section class="satin" id="gifts">
+  <div class="px"><video class="bgv" muted loop playsinline preload="none" data-loop="satin" aria-hidden="true"></video></div>
+  <div class="note rv">
+    <h2 data-gift-lead></h2><p data-gift-text></p>
+    <div class="et"><small>e-Transfer</small><b data-gift-email></b><button class="btn dark" type="button" data-copy>Copy email</button></div>
+  </div>
+</section>
+
+<!-- 9 · the RSVP, with the main course -->
+<section class="menu" id="rsvp">
+  <div class="hold"><video class="bgv" muted loop playsinline preload="none" data-loop="table" aria-hidden="true"></video><div class="shade deep"></div></div>
+  <div class="menu-in">
+    <div class="rv c"><h2>Will you celebrate with us?</h2><p class="lead" data-by></p></div>
+    <p class="notice rv"><b>Please take note</b><span data-notice></span></p>
+    <form id="f" novalidate>
+      <label class="fld" for="name"><span>Your full name</span><input id="name" name="name" autocomplete="name" maxlength="120"></label>
+      <label class="fld" for="email"><span>Email</span><input id="email" name="email" type="email" autocomplete="email" maxlength="160"></label>
+      <div class="ask"><p id="q1">Will you be there?</p><div class="pair" role="group" aria-labelledby="q1" data-group="attending"><button type="button" data-v="yes">Yes, with joy</button><button type="button" data-v="no">Sadly, I cannot make it</button></div></div>
+      <div class="yes" hidden>
+        <div class="ask"><p id="q2">Your main course</p><div class="meals" role="group" aria-labelledby="q2" data-group="meal"></div></div>
+        <label class="fld" for="dietary"><span>Dietary restrictions or allergies</span><input id="dietary" name="dietary" maxlength="300" placeholder="Write &ldquo;none&rdquo; if there are none"></label>
+        <div class="ask"><p id="q3">Are you bringing a plus one?</p><div class="pair" role="group" aria-labelledby="q3" data-group="plusOne"><button type="button" data-v="yes">Yes, one guest</button><button type="button" data-v="no">No, just me</button></div></div>
+        <div class="plus" hidden>
+          <label class="fld" for="plusName"><span>Your plus one&rsquo;s full name</span><input id="plusName" name="plusName" autocomplete="off" maxlength="120"></label>
+          <label class="fld" for="relationship"><span>Relationship to you</span><select id="relationship" name="relationship"><option value="">Please choose</option></select></label>
+          <label class="fld other" for="relOther" hidden><span>Tell us how you know each other</span><input id="relOther" name="relOther" maxlength="60"></label>
+          <div class="ask"><p id="q4">Their main course</p><div class="meals" role="group" aria-labelledby="q4" data-group="plusMeal"></div></div>
+          <label class="fld" for="plusDietary"><span>Their dietary restrictions or allergies</span><input id="plusDietary" name="plusDietary" maxlength="300" placeholder="Write &ldquo;none&rdquo; if there are none"></label>
+        </div>
+      </div>
+      <label class="fld" for="message"><span>A few words for the couple (optional)</span><textarea id="message" name="message" rows="3" maxlength="1000"></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <strong class="err" role="alert" hidden></strong>
+      <button class="btn solid" type="submit">Send my reply</button>
+      <p class="pre" hidden>Preview: replies are saved once the Google Sheet is connected.</p>
+    </form>
+    <div id="done" hidden tabindex="-1"><h3>Thank you</h3><p data-done-h></p><p data-done-p></p><button class="more" type="button" id="again">Change my reply</button></div>
+  </div>
+</section>
+
+<!-- 10 · footer -->
+<footer class="foot">
+  <div class="px"><video class="bgv" muted loop playsinline preload="none" data-loop="toast" aria-hidden="true"></video></div>
+  <div class="shade night"></div>
+  <div class="foot-in rv"><p class="names"><span data-bride></span> &amp; <span data-groom></span></p><p data-dateline></p></div>
+  <div class="credit"><span>Powered by</span><span class="jm" aria-label="JetMind Solutions Enterprises"><span class="jm-w"><b class="j1">JET</b><b class="j2">MIND</b><i class="jd"></i></span><span class="jm-s">SOLUTIONS ENTERPRISES</span></span></div>
+</footer>
+</main>
+
+<div class="lightbox" role="dialog" aria-label="Photo viewer"><button class="lb x" aria-label="Close">&times;</button><button class="lb p" aria-label="Previous">&#8592;</button><img alt=""><button class="lb n" aria-label="Next">&#8594;</button></div>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/send.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
